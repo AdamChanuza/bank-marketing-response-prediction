@@ -147,7 +147,7 @@ bank-marketing-response-prediction/
 │   └── final_random_forest_predictions.csv
 │
 ├── models/
-│   └── final_random_forest_model.joblib
+│   └── .gitkeep
 │
 ├── reports/
 │   └── figures/
@@ -158,6 +158,10 @@ bank-marketing-response-prediction/
 ├── .gitignore
 └── README.md
 ```
+
+## Model Artifact Note
+
+The trained `final_random_forest_model.joblib` file is generated locally by the notebook but is not tracked in this repository because it is a large exported artifact. The model can be recreated by running the notebook from start to finish.
 
 ## How to Run
 
