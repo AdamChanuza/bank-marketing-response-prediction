@@ -17,6 +17,8 @@ env/
 # Temporary files
 *.tmp
 *.log
+bank_marketing.zip
+bank_marketing_data/
 
 # Large/raw data files
 data/raw/*
@@ -24,7 +26,9 @@ data/processed/*
 
 # Keep folder structure
 !data/raw/.gitkeep
+!data/raw/README.md
 !data/processed/.gitkeep
+!data/processed/README.md
 
 # Exported model artifacts
 models/*.joblib

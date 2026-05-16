@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
+      .title { font-size: 28px; font-weight: 700; }
+      .label { font-size: 15px; }
+      .small { font-size: 13px; fill: #52606d; }
+      .legend { font-size: 14px; }
+      .axis { stroke: #333333; stroke-width: 1.2; }
+      .grid { stroke: #d9dee4; stroke-width: 1; }
+    </style>
+<text x="56" y="52" class="title">Model comparison: F1-score and ROC-AUC</text>
+<line x1="235.0" y1="77.0" x2="235.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="77.0" x2="915.0" y2="77.0" class="grid"/>
+<line x1="371.0" y1="77.0" x2="371.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="165.8" x2="915.0" y2="165.8" class="grid"/>
+<line x1="507.0" y1="77.0" x2="507.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="254.6" x2="915.0" y2="254.6" class="grid"/>
+<line x1="643.0" y1="77.0" x2="643.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="343.4" x2="915.0" y2="343.4" class="grid"/>
+<line x1="779.0" y1="77.0" x2="779.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="432.2" x2="915.0" y2="432.2" class="grid"/>
+<line x1="915.0" y1="77.0" x2="915.0" y2="521.0" class="grid"/>
+<line x1="235.0" y1="521.0" x2="915.0" y2="521.0" class="grid"/>
+<line x1="235" y1="77" x2="235" y2="539" class="axis"/>
+<line x1="235" y1="539" x2="915" y2="539" class="axis"/>
+<text x="56" y="112" class="label">MLP Neural Network</text>
+<rect x="235" y="95" width="219.7" height="22" fill="#2f6f9f"/>
+<rect x="235" y="124" width="544.8" height="22" fill="#c47f2f"/>
+<text x="462.7" y="111" class="small">0.323</text>
+<text x="787.8" y="140" class="small">0.801</text>
+<text x="56" y="186" class="label">Logistic Regression</text>
+<rect x="235" y="169" width="225.9" height="22" fill="#2f6f9f"/>
+<rect x="235" y="198" width="544.5" height="22" fill="#c47f2f"/>
+<text x="468.9" y="185" class="small">0.332</text>
+<text x="787.5" y="214" class="small">0.801</text>
+<text x="56" y="260" class="label">Decision Tree</text>
+<rect x="235" y="243" width="311.2" height="22" fill="#2f6f9f"/>
+<rect x="235" y="272" width="541.3" height="22" fill="#c47f2f"/>
+<text x="554.2" y="259" class="small">0.458</text>
+<text x="784.3" y="288" class="small">0.796</text>
+<text x="56" y="334" class="label">Extra Trees</text>
+<rect x="235" y="317" width="335.6" height="22" fill="#2f6f9f"/>
+<rect x="235" y="346" width="543.4" height="22" fill="#c47f2f"/>
+<text x="578.6" y="333" class="small">0.493</text>
+<text x="786.4" y="362" class="small">0.799</text>
+<text x="56" y="408" class="label">Gradient Boosting</text>
+<rect x="235" y="391" width="343.6" height="22" fill="#2f6f9f"/>
+<rect x="235" y="420" width="555.1" height="22" fill="#c47f2f"/>
+<text x="586.6" y="407" class="small">0.505</text>
+<text x="798.1" y="436" class="small">0.816</text>
+<text x="56" y="482" class="label">Random Forest</text>
+<rect x="235" y="465" width="355.2" height="22" fill="#2f6f9f"/>
+<rect x="235" y="494" width="549.4" height="22" fill="#c47f2f"/>
+<text x="598.2" y="481" class="small">0.522</text>
+<text x="792.4" y="510" class="small">0.808</text>
+<rect x="720" y="76" width="16" height="16" fill="#2f6f9f"/>
+<text x="744" y="89" class="legend">F1-score</text>
+<rect x="820" y="76" width="16" height="16" fill="#c47f2f"/>
+<text x="844" y="89" class="legend">ROC-AUC</text>
+</svg>

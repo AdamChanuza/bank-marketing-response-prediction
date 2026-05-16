@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
+      .title { font-size: 28px; font-weight: 700; }
+      .label { font-size: 15px; }
+      .small { font-size: 13px; fill: #52606d; }
+      .legend { font-size: 14px; }
+      .axis { stroke: #333333; stroke-width: 1.2; }
+      .grid { stroke: #d9dee4; stroke-width: 1; }
+    </style>
+<text x="56" y="52" class="title">Random Forest permutation importance</text>
+<line x1="260.0" y1="80.0" x2="260.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="80.0" x2="885.0" y2="80.0" class="grid"/>
+<line x1="385.0" y1="80.0" x2="385.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="176.0" x2="885.0" y2="176.0" class="grid"/>
+<line x1="510.0" y1="80.0" x2="510.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="272.0" x2="885.0" y2="272.0" class="grid"/>
+<line x1="635.0" y1="80.0" x2="635.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="368.0" x2="885.0" y2="368.0" class="grid"/>
+<line x1="760.0" y1="80.0" x2="760.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="464.0" x2="885.0" y2="464.0" class="grid"/>
+<line x1="885.0" y1="80.0" x2="885.0" y2="560.0" class="grid"/>
+<line x1="260.0" y1="560.0" x2="885.0" y2="560.0" class="grid"/>
+<line x1="260" y1="80" x2="260" y2="572" class="axis"/>
+<line x1="260" y1="572" x2="885" y2="572" class="axis"/>
+<text x="56" y="109" class="label">housing</text>
+<rect x="260" y="92" width="54.6" height="22" fill="#2f6f9f"/>
+<line x1="365.2" y1="89" x2="365.2" y2="117" stroke="#333333" stroke-width="1.4"/>
+<text x="322.6" y="109" class="small">0.0019</text>
+<text x="56" y="149" class="label">pdays</text>
+<rect x="260" y="132" width="55.4" height="22" fill="#2f6f9f"/>
+<line x1="344.6" y1="129" x2="344.6" y2="157" stroke="#333333" stroke-width="1.4"/>
+<text x="323.4" y="149" class="small">0.0019</text>
+<text x="56" y="189" class="label">day_of_week</text>
+<rect x="260" y="172" width="65.4" height="22" fill="#2f6f9f"/>
+<line x1="424.5" y1="169" x2="424.5" y2="197" stroke="#333333" stroke-width="1.4"/>
+<text x="333.4" y="189" class="small">0.0022</text>
+<text x="56" y="229" class="label">default</text>
+<rect x="260" y="212" width="69.1" height="22" fill="#2f6f9f"/>
+<line x1="379.0" y1="209" x2="379.0" y2="237" stroke="#333333" stroke-width="1.4"/>
+<text x="337.1" y="229" class="small">0.0024</text>
+<text x="56" y="269" class="label">age</text>
+<rect x="260" y="252" width="69.7" height="22" fill="#2f6f9f"/>
+<line x1="416.8" y1="249" x2="416.8" y2="277" stroke="#333333" stroke-width="1.4"/>
+<text x="337.7" y="269" class="small">0.0024</text>
+<text x="56" y="309" class="label">poutcome</text>
+<rect x="260" y="292" width="93.0" height="22" fill="#2f6f9f"/>
+<line x1="382.6" y1="289" x2="382.6" y2="317" stroke="#333333" stroke-width="1.4"/>
+<text x="361.0" y="309" class="small">0.0032</text>
+<text x="56" y="349" class="label">month</text>
+<rect x="260" y="332" width="94.4" height="22" fill="#2f6f9f"/>
+<line x1="424.6" y1="329" x2="424.6" y2="357" stroke="#333333" stroke-width="1.4"/>
+<text x="362.4" y="349" class="small">0.0032</text>
+<text x="56" y="389" class="label">campaign</text>
+<rect x="260" y="372" width="100.1" height="22" fill="#2f6f9f"/>
+<line x1="384.8" y1="369" x2="384.8" y2="397" stroke="#333333" stroke-width="1.4"/>
+<text x="368.1" y="389" class="small">0.0034</text>
+<text x="56" y="429" class="label">nr.employed</text>
+<rect x="260" y="412" width="182.8" height="22" fill="#2f6f9f"/>
+<line x1="527.0" y1="409" x2="527.0" y2="437" stroke="#333333" stroke-width="1.4"/>
+<text x="450.8" y="429" class="small">0.0063</text>
+<text x="56" y="469" class="label">euribor3m</text>
+<rect x="260" y="452" width="329.0" height="22" fill="#2f6f9f"/>
+<line x1="671.0" y1="449" x2="671.0" y2="477" stroke="#333333" stroke-width="1.4"/>
+<text x="597.0" y="469" class="small">0.0113</text>
+<text x="56" y="509" class="label">emp.var.rate</text>
+<rect x="260" y="492" width="424.2" height="22" fill="#2f6f9f"/>
+<line x1="794.4" y1="489" x2="794.4" y2="517" stroke="#333333" stroke-width="1.4"/>
+<text x="692.2" y="509" class="small">0.0146</text>
+<text x="56" y="549" class="label">contact</text>
+<rect x="260" y="532" width="625.0" height="22" fill="#2f6f9f"/>
+<line x1="998.0" y1="529" x2="998.0" y2="557" stroke="#333333" stroke-width="1.4"/>
+<text x="893.0" y="549" class="small">0.0215</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
+      .title { font-size: 28px; font-weight: 700; }
+      .label { font-size: 15px; }
+      .small { font-size: 13px; fill: #52606d; }
+      .legend { font-size: 14px; }
+      .axis { stroke: #333333; stroke-width: 1.2; }
+      .grid { stroke: #d9dee4; stroke-width: 1; }
+    </style>
+<text x="56" y="52" class="title">Random Forest threshold trade-off</text>
+<line x1="96.0" y1="95.0" x2="96.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="95.0" x2="886.0" y2="95.0" class="grid"/>
+<line x1="254.0" y1="95.0" x2="254.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="177.0" x2="886.0" y2="177.0" class="grid"/>
+<line x1="412.0" y1="95.0" x2="412.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="259.0" x2="886.0" y2="259.0" class="grid"/>
+<line x1="570.0" y1="95.0" x2="570.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="341.0" x2="886.0" y2="341.0" class="grid"/>
+<line x1="728.0" y1="95.0" x2="728.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="423.0" x2="886.0" y2="423.0" class="grid"/>
+<line x1="886.0" y1="95.0" x2="886.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="505.0" x2="886.0" y2="505.0" class="grid"/>
+<line x1="96" y1="95" x2="96" y2="505" class="axis"/>
+<line x1="96" y1="505" x2="886" y2="505" class="axis"/>
+<text x="78.0" y="535" class="small">0.10</text>
+<text x="48" y="510.0" class="small">0.0</text>
+<text x="236.0" y="535" class="small">0.26</text>
+<text x="48" y="428.0" class="small">0.2</text>
+<text x="394.0" y="535" class="small">0.42</text>
+<text x="48" y="346.0" class="small">0.4</text>
+<text x="552.0" y="535" class="small">0.58</text>
+<text x="48" y="264.0" class="small">0.6</text>
+<text x="710.0" y="535" class="small">0.74</text>
+<text x="48" y="182.0" class="small">0.8</text>
+<text x="868.0" y="535" class="small">0.90</text>
+<text x="48" y="100.0" class="small">1.0</text>
+<polyline points="96.0,454.5 145.4,445.5 194.8,431.5 244.1,413.2 293.5,389.0 342.9,366.0 392.3,346.7 441.6,329.1 491.0,319.2 540.4,311.8 589.8,301.3 639.1,292.2 688.5,274.3 737.9,257.4 787.2,237.7 836.6,210.5 886.0,196.1" fill="none" stroke="#2f6f9f" stroke-width="3"/>
+<circle cx="96.0" cy="454.5" r="4.5" fill="#2f6f9f"/>
+<circle cx="145.4" cy="445.5" r="4.5" fill="#2f6f9f"/>
+<circle cx="194.8" cy="431.5" r="4.5" fill="#2f6f9f"/>
+<circle cx="244.1" cy="413.2" r="4.5" fill="#2f6f9f"/>
+<circle cx="293.5" cy="389.0" r="4.5" fill="#2f6f9f"/>
+<circle cx="342.9" cy="366.0" r="4.5" fill="#2f6f9f"/>
+<circle cx="392.3" cy="346.7" r="4.5" fill="#2f6f9f"/>
+<circle cx="441.6" cy="329.1" r="4.5" fill="#2f6f9f"/>
+<circle cx="491.0" cy="319.2" r="4.5" fill="#2f6f9f"/>
+<circle cx="540.4" cy="311.8" r="4.5" fill="#2f6f9f"/>
+<circle cx="589.8" cy="301.3" r="4.5" fill="#2f6f9f"/>
+<circle cx="639.1" cy="292.2" r="4.5" fill="#2f6f9f"/>
+<circle cx="688.5" cy="274.3" r="4.5" fill="#2f6f9f"/>
+<circle cx="737.9" cy="257.4" r="4.5" fill="#2f6f9f"/>
+<circle cx="787.2" cy="237.7" r="4.5" fill="#2f6f9f"/>
+<circle cx="836.6" cy="210.5" r="4.5" fill="#2f6f9f"/>
+<circle cx="886.0" cy="196.1" r="4.5" fill="#2f6f9f"/>
+<line x1="715" y1="82" x2="743" y2="82" stroke="#2f6f9f" stroke-width="3"/>
+<text x="752" y="87" class="legend">Precision</text>
+<polyline points="96.0,109.1 145.4,130.3 194.8,162.2 244.1,186.0 293.5,207.2 342.9,226.7 392.3,238.1 441.6,244.8 491.0,252.3 540.4,258.9 589.8,269.1 639.1,288.5 688.5,316.3 737.9,343.3 787.2,381.7 836.6,417.1 886.0,457.7" fill="none" stroke="#6f8f3d" stroke-width="3"/>
+<circle cx="96.0" cy="109.1" r="4.5" fill="#6f8f3d"/>
+<circle cx="145.4" cy="130.3" r="4.5" fill="#6f8f3d"/>
+<circle cx="194.8" cy="162.2" r="4.5" fill="#6f8f3d"/>
+<circle cx="244.1" cy="186.0" r="4.5" fill="#6f8f3d"/>
+<circle cx="293.5" cy="207.2" r="4.5" fill="#6f8f3d"/>
+<circle cx="342.9" cy="226.7" r="4.5" fill="#6f8f3d"/>
+<circle cx="392.3" cy="238.1" r="4.5" fill="#6f8f3d"/>
+<circle cx="441.6" cy="244.8" r="4.5" fill="#6f8f3d"/>
+<circle cx="491.0" cy="252.3" r="4.5" fill="#6f8f3d"/>
+<circle cx="540.4" cy="258.9" r="4.5" fill="#6f8f3d"/>
+<circle cx="589.8" cy="269.1" r="4.5" fill="#6f8f3d"/>
+<circle cx="639.1" cy="288.5" r="4.5" fill="#6f8f3d"/>
+<circle cx="688.5" cy="316.3" r="4.5" fill="#6f8f3d"/>
+<circle cx="737.9" cy="343.3" r="4.5" fill="#6f8f3d"/>
+<circle cx="787.2" cy="381.7" r="4.5" fill="#6f8f3d"/>
+<circle cx="836.6" cy="417.1" r="4.5" fill="#6f8f3d"/>
+<circle cx="886.0" cy="457.7" r="4.5" fill="#6f8f3d"/>
+<line x1="715" y1="106" x2="743" y2="106" stroke="#6f8f3d" stroke-width="3"/>
+<text x="752" y="111" class="legend">Recall</text>
+<polyline points="96.0,415.4 145.4,402.3 194.8,384.0 244.1,362.4 293.5,338.0 342.9,319.6 392.3,306.3 441.6,295.1 491.0,290.8 540.4,288.5 589.8,286.4 639.1,290.4 688.5,297.4 737.9,309.4 787.2,336.3 836.6,369.6 886.0,423.0" fill="none" stroke="#c47f2f" stroke-width="3"/>
+<circle cx="96.0" cy="415.4" r="4.5" fill="#c47f2f"/>
+<circle cx="145.4" cy="402.3" r="4.5" fill="#c47f2f"/>
+<circle cx="194.8" cy="384.0" r="4.5" fill="#c47f2f"/>
+<circle cx="244.1" cy="362.4" r="4.5" fill="#c47f2f"/>
+<circle cx="293.5" cy="338.0" r="4.5" fill="#c47f2f"/>
+<circle cx="342.9" cy="319.6" r="4.5" fill="#c47f2f"/>
+<circle cx="392.3" cy="306.3" r="4.5" fill="#c47f2f"/>
+<circle cx="441.6" cy="295.1" r="4.5" fill="#c47f2f"/>
+<circle cx="491.0" cy="290.8" r="4.5" fill="#c47f2f"/>
+<circle cx="540.4" cy="288.5" r="4.5" fill="#c47f2f"/>
+<circle cx="589.8" cy="286.4" r="4.5" fill="#c47f2f"/>
+<circle cx="639.1" cy="290.4" r="4.5" fill="#c47f2f"/>
+<circle cx="688.5" cy="297.4" r="4.5" fill="#c47f2f"/>
+<circle cx="737.9" cy="309.4" r="4.5" fill="#c47f2f"/>
+<circle cx="787.2" cy="336.3" r="4.5" fill="#c47f2f"/>
+<circle cx="836.6" cy="369.6" r="4.5" fill="#c47f2f"/>
+<circle cx="886.0" cy="423.0" r="4.5" fill="#c47f2f"/>
+<line x1="715" y1="130" x2="743" y2="130" stroke="#c47f2f" stroke-width="3"/>
+<text x="752" y="135" class="legend">F1-score</text>
+<line x1="589.8" y1="95" x2="589.8" y2="505" stroke="#333333" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="601.8" y="123" class="small">Best F1 at 0.60</text>
+<text x="431.0" y="580" class="label">Decision threshold</text>
+<text x="18" y="350.0" class="label" transform="rotate(-90 18 350.0)">Score</text>
+</svg>

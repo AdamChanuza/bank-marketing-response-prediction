@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
+      .title { font-size: 28px; font-weight: 700; }
+      .label { font-size: 15px; }
+      .small { font-size: 13px; fill: #52606d; }
+      .legend { font-size: 14px; }
+      .axis { stroke: #333333; stroke-width: 1.2; }
+      .grid { stroke: #d9dee4; stroke-width: 1; }
+    </style>
+<text x="56" y="52" class="title">Campaign targeting lift by contact volume</text>
+<line x1="96.0" y1="95.0" x2="96.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="95.0" x2="886.0" y2="95.0" class="grid"/>
+<line x1="254.0" y1="95.0" x2="254.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="177.0" x2="886.0" y2="177.0" class="grid"/>
+<line x1="412.0" y1="95.0" x2="412.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="259.0" x2="886.0" y2="259.0" class="grid"/>
+<line x1="570.0" y1="95.0" x2="570.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="341.0" x2="886.0" y2="341.0" class="grid"/>
+<line x1="728.0" y1="95.0" x2="728.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="423.0" x2="886.0" y2="423.0" class="grid"/>
+<line x1="886.0" y1="95.0" x2="886.0" y2="505.0" class="grid"/>
+<line x1="96.0" y1="505.0" x2="886.0" y2="505.0" class="grid"/>
+<line x1="96" y1="95" x2="96" y2="505" class="axis"/>
+<line x1="96" y1="505" x2="886" y2="505" class="axis"/>
+<text x="78.0" y="535" class="small">10%</text>
+<text x="48" y="510.0" class="small">0.0x</text>
+<text x="236.0" y="535" class="small">18%</text>
+<text x="48" y="428.0" class="small">1.1x</text>
+<text x="394.0" y="535" class="small">26%</text>
+<text x="48" y="346.0" class="small">2.1x</text>
+<text x="552.0" y="535" class="small">34%</text>
+<text x="48" y="264.0" class="small">3.2x</text>
+<text x="710.0" y="535" class="small">42%</text>
+<text x="48" y="182.0" class="small">4.2x</text>
+<text x="868.0" y="535" class="small">50%</text>
+<text x="48" y="100.0" class="small">5.3x</text>
+<polyline points="96.0,125.4 293.5,250.3 491.0,315.5 688.5,353.9 886.0,376.8" fill="none" stroke="#2f6f9f" stroke-width="3"/>
+<circle cx="96.0" cy="125.4" r="4.5" fill="#2f6f9f"/>
+<circle cx="293.5" cy="250.3" r="4.5" fill="#2f6f9f"/>
+<circle cx="491.0" cy="315.5" r="4.5" fill="#2f6f9f"/>
+<circle cx="688.5" cy="353.9" r="4.5" fill="#2f6f9f"/>
+<circle cx="886.0" cy="376.8" r="4.5" fill="#2f6f9f"/>
+<line x1="715" y1="82" x2="743" y2="82" stroke="#2f6f9f" stroke-width="3"/>
+<text x="752" y="87" class="legend">Random Forest</text>
+<polyline points="96.0,141.2 293.5,246.5 491.0,314.6 688.5,352.2 886.0,374.8" fill="none" stroke="#6f8f3d" stroke-width="3"/>
+<circle cx="96.0" cy="141.2" r="4.5" fill="#6f8f3d"/>
+<circle cx="293.5" cy="246.5" r="4.5" fill="#6f8f3d"/>
+<circle cx="491.0" cy="314.6" r="4.5" fill="#6f8f3d"/>
+<circle cx="688.5" cy="352.2" r="4.5" fill="#6f8f3d"/>
+<circle cx="886.0" cy="374.8" r="4.5" fill="#6f8f3d"/>
+<line x1="715" y1="106" x2="743" y2="106" stroke="#6f8f3d" stroke-width="3"/>
+<text x="752" y="111" class="legend">Gradient Boosting</text>
+<polyline points="96.0,157.9 293.5,254.0 491.0,318.3 688.5,355.0 886.0,377.8" fill="none" stroke="#c47f2f" stroke-width="3"/>
+<circle cx="96.0" cy="157.9" r="4.5" fill="#c47f2f"/>
+<circle cx="293.5" cy="254.0" r="4.5" fill="#c47f2f"/>
+<circle cx="491.0" cy="318.3" r="4.5" fill="#c47f2f"/>
+<circle cx="688.5" cy="355.0" r="4.5" fill="#c47f2f"/>
+<circle cx="886.0" cy="377.8" r="4.5" fill="#c47f2f"/>
+<line x1="715" y1="130" x2="743" y2="130" stroke="#c47f2f" stroke-width="3"/>
+<text x="752" y="135" class="legend">Logistic Regression</text>
+<text x="431.0" y="580" class="label">Top clients targeted</text>
+<text x="18" y="350.0" class="label" transform="rotate(-90 18 350.0)">Lift vs baseline</text>
+</svg>

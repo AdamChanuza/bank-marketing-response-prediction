@@ -133,7 +133,9 @@ bank-marketing-response-prediction/
 
 ├── data/
 │   ├── raw/
+│   │   └── README.md
 │   └── processed/
+│       └── README.md
 │
 ├── notebooks/
 │   └── 01_bank_marketing_response_prediction.ipynb
@@ -150,13 +152,34 @@ bank-marketing-response-prediction/
 │   └── .gitkeep
 │
 ├── reports/
-│   └── figures/
+│   ├── figures/
+│   │   ├── campaign_targeting_lift.svg
+│   │   ├── model_comparison_metrics.svg
+│   │   ├── random_forest_permutation_importance.svg
+│   │   ├── random_forest_threshold_tradeoff.svg
+│   │   └── README.md
+│   └── html/
+│       └── 01_bank_marketing_response_prediction.html
 │
-├── src/
+├── scripts/
+│   └── generate_report_figures.py
 │
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
+
+## Generated Reports
+
+The repository includes report-ready outputs in two forms:
+
+- `reports/html/01_bank_marketing_response_prediction.html` — exported notebook report,
+- `reports/figures/*.svg` — charts regenerated from the CSV files in `outputs/`.
+
+To refresh the figures after rerunning the notebook:
+
+```bash
+python3 scripts/generate_report_figures.py
 ```
 
 ## Model Artifact Note
